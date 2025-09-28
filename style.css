@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: 'Integral CF';
+    /* Nome que você dará à fonte */
+    src: url('caminho/para/integral-cf-regular.woff2') format('woff2'),
+        url('caminho/para/integral-cf-regular.woff') format('woff');
+    /* Você pode incluir mais formatos para maior compatibilidade */
+    font-weight: normal;
+    font-style: normal;
+}
+
+@import url('https://fonts.cdnfonts.com/css/satoshi');
+
+body {
+    width: 100%;
+    margin: auto;
+}
+
+.promoçao{
+    background-color: black;
+    color: aliceblue;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    font-size: 12px;
+}
+
+header {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    height: 120px;
+    width: auto;
+    margin: 0px 75px;
+}
+
+header h1 {
+    color: black;
+    display: flex;
+    justify-content: center;
+    font-family: 'Integral CF', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    margin-left: 100px;
+
+}
+
+nav ul {
+    font-family: 'Satoshi', sans-serif;
+    list-style-type: none;
+    font-size: 17px;
+    white-space: nowrap;
+    display: inline-flex;
+    width: 600px;
+
+}
+
+ul li {
+    margin: 5px 46px;
+}
+
+.search input {
+    display: flex;
+    width: 600px;
+    height: 40px;
+    margin-top: 7px;
+    border-radius: 28px;
+    border-style: none;
+    text-align: center;
+    background-image: url(/images/icons/Frame\ \(1\).png);
+    background-repeat: no-repeat;
+    background-color: rgb(230, 230, 230);
+}
+
+.menu-2{
+    margin-right: 90px;
+    margin-left: 5px;
+}
+.carrinho img {
+    padding-right: 28px;
+}
+
+.login img {
+    padding-top: 10px;
+    padding-right: 20px;
+}
+
+.main-content {
+  display: flex;       
+  flex-direction: column;                
+}
+
+.anuncio-prin{
+    display: block;
+    background-color: rgb(132, 82, 197);
+    padding: 60px 70px 80px 70px;
+    background-image: url(/images/Rectangle\ 2.png);
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-color: blueviolet;
+}
+
+.anuncio-prin h1{
+    color: black;
+    font-family: 'Integral CF', sans-serif;
+    font-size: 70px;
+    font-weight: 800;
+    padding-right: 40px;
+}
+
+.anuncio-prin h3{
+    font-family: 'Satoshi', sans-serif;
+    color: rgb(158, 158, 158);
+    font-size: 16px;
+    margin-top: 30px ;
+    font-weight: 200;
+}
+
+.anuncio-prin button{
+    width: 220px;
+    height: 60px;
+    margin: 40px 0px 12px 70px;
+    border-radius: 30px;
+    background-color: black;
+    border-style: none;
+    color: aliceblue;
+    font-family: 'Satoshi', sans-serif;
+    font-size: 16px;
+}
+.anuncio-prin h1{
+    margin-left: 70px;
+}
+
+.anuncio-prin h3{
+    margin-left: 70px;
+}
+
+.infor-prin{
+    display: flex;
+    margin-top: 35px;
+    margin-right: 760px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.info-1 h1{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    width: 190px;
+}
+
+.info-1 h2{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 16px;
+    white-space: nowrap;
+    color: rgb(158, 158, 158) ;
+    font-weight: lighter;   
+    margin-left: 70px;
+    width: 190px;
+    
+}
+
+.borda-sep{
+    border-right: 1px solid rgba(8, 2, 2, 0.096);
+    width: 260px;
+}
+
+.marcas{
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px;
+}
+
+
